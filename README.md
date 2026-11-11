@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Telegram Messenger: messages to any chat or topic from your own Telegram Web, proven by a screenshot" width="100%"/>
+<img src="assets/banner.jpg" alt="Telegram Messenger: messages to any chat or topic from your own Telegram Web, proven by a screenshot" width="100%"/>
 
 <br/>
 
@@ -126,7 +126,7 @@ telegram-messenger/
 ├── scripts/
 │   └── tg.ps1                        # Tg-Start, Tg-Open, Tg-Type, Tg-Send, Tg-Shot
 └── assets/
-    └── banner.svg
+    └── banner.jpg
 ```
 
 <br/>
@@ -145,5 +145,5 @@ Versions follow [SemVer](https://semver.org); see [CHANGELOG.md](CHANGELOG.md). 
 
 <div align="center">
 <br/>
-<sub>Built for <a href="https://claude.com/claude-code">Claude Code</a></sub>
+<sub>Built for <a href="https://claude.com/claude-code">Claude Code</a> · Banner photo by <a href="https://unsplash.com/@joshmccausland">Josh McCausland</a> on <a href="https://unsplash.com/photos/blue-sky-and-white-clouds-IZ7bu7XN_ao">Unsplash</a></sub>
 </div>
