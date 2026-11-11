@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.zip
+references/known-chats.md
+references/blocked-chats.txt
